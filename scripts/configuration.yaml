@@ -1,0 +1,25 @@
+homeassistant: false
+permit_join: true
+mqtt:
+  base_topic: zigbee2mqtt
+  server: mqtt://192.168.1.166
+serial:
+  port: >-
+    /dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_fcc76193cbc9eb11a3ca914f1d69213e-if00-port0
+devices:
+  '0x00158d00036b215b':
+    friendly_name: '0x00158d00036b215b'
+  '0x00158d00056a197e':
+    friendly_name: '0x00158d00056a197e'
+  '0x00124b0025134b44':
+    friendly_name: '0x00124b0025134b44'
+  '0x00158d000321d176':
+    friendly_name: '0x00158d000321d176'
+  '0x00158d000346b6c8':
+    friendly_name: '0x00158d000346b6c8'
+  '0x00158d00056a4663':
+    friendly_name: '0x00158d00056a4663'
+  '0x84182600000fd14d':
+    friendly_name: '0x84182600000fd14d'
+  '0x00158d00032302c7':
+    friendly_name: '0x00158d00032302c7'
