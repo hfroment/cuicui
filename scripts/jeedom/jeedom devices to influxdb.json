@@ -384,6 +384,11 @@
         "DataType": "Humidity",
         "Idx": "437"
     },
+    "1849": {
+        "Comment": "Zenpad-% batterie",
+        "DataType": "Percent",
+        "Idx": "1849"
+    },
     "2030": {
         "Comment": "Ext�rieur sous abri-Temperature",
         "DataType": "Temperature",
