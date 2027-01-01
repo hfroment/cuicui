@@ -439,6 +439,26 @@
         "DataType": "Temperature",
         "Idx": "2629"
     },
+    "2676": {
+        "Comment": "Blagnac-ff",
+        "DataType": "ff",
+        "Idx": "2676"
+    },
+    "2677": {
+        "Comment": "Blagnac-fxi10",
+        "DataType": "fxi10",
+        "Idx": "2677"
+    },
+    "2678": {
+        "Comment": "Francazal-ff",
+        "DataType": "ff",
+        "Idx": "1678"
+    },
+    "2679": {
+        "Comment": "Francazal-fxi10",
+        "DataType": "fxi10",
+        "Idx": "2679"
+    },
     "29": {
         "Comment": "LFBO-Temperature",
         "DataType": "Temperature",
