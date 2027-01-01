@@ -24,4 +24,6 @@
 */5 * * * * /bin/bash /home/flea/scripts/drive.sh >/home/flea/drive.log 2>&1
 */6 * * * * /bin/bash /home/flea/melcloud/pac.sh >/dev/null 2>&1
 */6 * * * * /usr/bin/python3 /home/flea/scripts/MeteoPuydaniel.py >/dev/null 2>&1
+*/6 * * * * /bin/bash /home/flea/scripts/ObservationsFrancazal.sh >/dev/null 2>&1
+*/6 * * * * /bin/bash /home/flea/scripts/ObservationsBlagnac.sh >/dev/null 2>&1
 0 * * * * /bin/bash /home/flea/scripts/tapo.sh >/dev/null 2>&1
